@@ -20,7 +20,7 @@ WITH
 	tInspectionsInProgress as (
 		SELECT ProjectID, COUNT(ID) as InspectionsCount
 		FROM dbo.WFActivity  
-		WHERE ClosedDate is not NULL
+		WHERE ClosedDate is NULL
 		GROUP BY ProjectID
 	)
 SELECT
